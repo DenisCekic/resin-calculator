@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Resin &amp; Silicone Calculator</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧪</text></svg>">
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <h1>Resin &amp; Silicone Calculator</h1>
+    <p class="subtitle">Bambu model volume (mm³) → Part A + Part B (grams + ml)</p>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <!-- Tabs injected by JS -->
+  </nav>
+
+  <main id="panels">
+    <!-- Panels injected by JS -->
+  </main>
+
+  <footer>
+    <span class="storage-note">Profiles saved in your browser (localStorage)</span>
+    <button id="export-btn" class="btn btn-ghost btn-sm">Export</button>
+    <button id="import-btn" class="btn btn-ghost btn-sm">Import</button>
+    <input type="file" id="import-file" accept=".json" hidden>
+  </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
